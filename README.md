@@ -42,9 +42,3 @@ python test.py --dataset heat     # 三个参照对比 + 出图
 ```
 
 详细参数、输出文件与结果判读见各目录下的 README。
-
-## 来源
-
-- `01-DeepOnet/` 的初始代码整理自 [truewzy/neural-operator](https://gitee.com/truewzy/neural-operator)。
-- `03-LNO/` 的 `legendres/` 矩阵与网络结构参考 [truewzy/torch-local-neural-operators](https://gitee.com/truewzy/torch-local-neural-operators)，教学版重写了数据、训练、评估与绘图流程。
-- LNO 论文：[Local Neural Operator for Solving Partial Differential Equations on General Domains](https://arxiv.org/abs/2203.08145)。
