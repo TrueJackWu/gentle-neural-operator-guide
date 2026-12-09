@@ -1,0 +1,4 @@
+# 都已在 CPU / CUDA 上验证过
+torch>=2.0
+scipy>=1.10
+matplotlib>=3.7
