@@ -41,7 +41,9 @@ python train.py --dataset heat    # 训练，默认 5000 步
 python test.py --dataset heat     # 三个参照对比 + 出图
 ```
 
-详细参数、输出文件与结果判读见各目录下的 README。## 复现：从 clone 到出图
+详细参数、输出文件与结果判读见各目录下的 README。
+
+## 复现：从 clone 到出图
 
 三条命令链路，按顺序复制即可。总共约 10 分钟（CPU 也能跑，有 CUDA 自动用）。
 
